@@ -11,12 +11,12 @@
 
 | 檔案 | 內容 |
 |---|---|
-| `01-breast-cancer/01_乳癌分類.R` | 案例一程式（課程提供） |
-| `01-breast-cancer/breast_cancer_wdbc.csv` | 569 筆、30 個特徵，惡性 = 1、良性 = 0 |
-| `01-breast-cancer/Results_乳癌分類/` | 案例一的圖與表 |
-| `02-diabetes/02_糖尿病病程進展.R` | 案例二程式 |
-| `02-diabetes/diabetes_progression.csv` | 442 筆、10 個解釋變數，Y 是一年後的病程進展指標 |
-| `02-diabetes/results/` | 案例二的圖與表 |
+| `01_乳癌分類/01_乳癌分類.R` | 案例一程式（課程提供） |
+| `01_乳癌分類/breast_cancer_wdbc.csv` | 569 筆、30 個特徵，惡性 = 1、良性 = 0 |
+| `01_乳癌分類/Results_乳癌分類/` | 案例一的圖與表 |
+| `02_糖尿病病程進展/02_糖尿病病程進展.R` | 案例二程式 |
+| `02_糖尿病病程進展/diabetes_progression.csv` | 442 筆、10 個解釋變數，Y 是一年後的病程進展指標 |
+| `02_糖尿病病程進展/results/` | 案例二的圖與表 |
 
 執行前先安裝 `nnet`，再把工作目錄設在該案例的資料夾。
 
@@ -45,17 +45,17 @@ ANN 改變判斷門檻的結果：
 
 ### 圖 1　ROC 曲線
 
-<img src="01-breast-cancer/Results_乳癌分類/07_ROC_comparison.png" alt="ROC 曲線" width="600">
+<img src="01_乳癌分類/Results_乳癌分類/07_ROC_comparison.png" alt="ROC 曲線" width="600">
 
 ### 圖 2　預測機率
 
-<img src="01-breast-cancer/Results_乳癌分類/08_predicted_probability.png" alt="預測機率" width="600">
+<img src="01_乳癌分類/Results_乳癌分類/08_predicted_probability.png" alt="預測機率" width="600">
 
 ## 案例二：糖尿病病程進展
 
 ### 圖 3　資料探索
 
-<img src="02-diabetes/results/fig1_eda.png" alt="Y 分布與 BMI 散點圖" width="700">
+<img src="02_糖尿病病程進展/results/fig1_eda.png" alt="Y 分布與 BMI 散點圖" width="700">
 
 Y 稍微右偏（偏態係數 0.44）。BMI 越高，病程指標大致越高（相關係數 0.59），關係接近直線，但分散程度很大。
 
@@ -86,13 +86,13 @@ Linear Regression 三項指標都比較好，ANN 沒有帶來改善。可能的�
 
 ### 圖 4　實際值與預測值
 
-<img src="02-diabetes/results/fig2_observed_vs_predicted.png" alt="實際值與預測值" width="700">
+<img src="02_糖尿病病程進展/results/fig2_observed_vs_predicted.png" alt="實際值與預測值" width="700">
 
 兩個模型都有把高的猜低、低的猜高的情形。
 
 ### 圖 5　殘差圖
 
-<img src="02-diabetes/results/fig3_residual_vs_fitted.png" alt="殘差圖" width="700">
+<img src="02_糖尿病病程進展/results/fig3_residual_vs_fitted.png" alt="殘差圖" width="700">
 
 兩個模型的殘差都散得很開，ANN 的極端殘差比較多。
 
